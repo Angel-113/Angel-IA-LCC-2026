@@ -17,3 +17,4 @@ Esta es una copia del documento `Lista_de_ejercicios.md` del repositorio del pro
 | Ejercicio_7 | [Clustering con k-medias, ejercicio 1](<Ejercicio 7 - Clustering con k-medias, ejercicio 1>) | - [ x ] |
 | Ejercicio_8 | [Q-learning, ejercicio 1](<Ejercicio 8 - Q-learning, ejercicio 1>) | - [ x ] |
 | Ejercicio_9 | [Razonamiento lógico, ejercicio 1](<Ejercicio 9 - Razonamiento lógico, ejercicio 1>) | - [ x ] |
+| Ejercicio_10 | [Visión computacional, ejercicio 1](<Ejercicio 10 - Visión computacional, ejercicio 1>) | - [ ] |

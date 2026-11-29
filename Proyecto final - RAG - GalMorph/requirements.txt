@@ -1,0 +1,18 @@
+# GalMorph-RAG v0.1 — Python 3.12
+# Direct runtime dependencies; resolve and lock after integration testing.
+
+# API and web interface
+fastapi
+uvicorn
+streamlit
+httpx
+python-multipart
+
+# Retrieval and generation
+chromadb
+google-genai
+
+# Data validation and document ingestion
+pydantic>=2,<3
+pypdf
+python-dotenv
