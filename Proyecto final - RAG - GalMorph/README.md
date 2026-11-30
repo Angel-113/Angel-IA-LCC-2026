@@ -5,9 +5,7 @@ Un sistema RAG que responde preguntas de investigación sobre morfología de gal
 | Equipo  GalMorph | 
 |------------------|
 | Castillo Aranda Ángel Ricardo |
-|--|
 | Lara Andrade Luis |
-|--|
 
 ## Organización del proyecto
 
