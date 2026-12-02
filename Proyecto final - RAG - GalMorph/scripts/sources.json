@@ -1,0 +1,1037 @@
+{
+  "documents": [
+    {
+      "document_id": "openstax-26-1-the-discovery-of-galaxies",
+      "title": "Astronomy 2e — 26.1 The Discovery of Galaxies",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C1.01",
+        "C1.09"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-26-2-types-of-galaxies",
+      "title": "Astronomy 2e — 26.2 Types of Galaxies",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C1.02",
+        "C1.03",
+        "C1.04"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-26-3-properties-of-galaxies",
+      "title": "Astronomy 2e — 26.3 Properties of Galaxies",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C1.08",
+        "C2.03",
+        "C2.04"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-26-5-the-expanding-universe",
+      "title": "Astronomy 2e — 26.5 The Expanding Universe",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C1.10",
+        "C1.12"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-28-1-observations-of-distant-galaxies",
+      "title": "Astronomy 2e — 28.1 Observations of Distant Galaxies",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C1.09",
+        "C4.08",
+        "C4.21"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/28-1-observations-of-distant-galaxies",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/28-1-observations-of-distant-galaxies",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-28-2-galaxy-mergers-and-active-galactic-nuclei",
+      "title": "Astronomy 2e — 28.2 Galaxy Mergers and Active Galactic Nuclei",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C2.07",
+        "C2.10",
+        "C2.14"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-28-3-the-distribution-of-galaxies-in-space",
+      "title": "Astronomy 2e — 28.3 The Distribution of Galaxies in Space",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C1.11",
+        "C2.12",
+        "C4.06"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-28-4-the-challenge-of-dark-matter",
+      "title": "Astronomy 2e — 28.4 The Challenge of Dark Matter",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C2.04",
+        "C2.16"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "openstax-28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe",
+      "title": "Astronomy 2e — 28.5 The Formation and Evolution of Galaxies and Structure in the Universe",
+      "authors_hint": "Andrew Fraknoi, David Morrison, Sidney C. Wolff, et al.",
+      "publication_year": 2022,
+      "topic_ids": [
+        "C2.01",
+        "C2.02",
+        "C2.14",
+        "C2.16"
+      ],
+      "source_type": "textbook_section",
+      "source_url": "https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe",
+      "download_url": "https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe",
+      "format": "txt",
+      "license": "CC BY-NC-SA 4.0 (book; check third-party content)",
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1403.2783",
+      "title": "The Evolution of Galaxy Structure over Cosmic Time",
+      "authors_hint": "Christopher J. Conselice",
+      "publication_year": 2014,
+      "topic_ids": [
+        "C1.02",
+        "C2.07",
+        "C2.14",
+        "C4.01",
+        "C4.13",
+        "C4.14",
+        "C4.21",
+        "C5.04"
+      ],
+      "source_type": "review",
+      "arxiv_id": "1403.2783",
+      "doi": "10.1146/annurev-astro-081913-040037",
+      "source_url": "https://arxiv.org/abs/1403.2783",
+      "download_url": "https://arxiv.org/pdf/1403.2783",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1412.2712",
+      "title": "Physical Models of Galaxy Formation in a Cosmological Framework",
+      "authors_hint": "Rachel S. Somerville; Romeel Davé",
+      "publication_year": 2015,
+      "topic_ids": [
+        "C2.01",
+        "C2.02",
+        "C2.05",
+        "C2.10",
+        "C2.11",
+        "C2.12",
+        "C3.07",
+        "C3.13",
+        "C5.17"
+      ],
+      "source_type": "review",
+      "arxiv_id": "1412.2712",
+      "doi": "10.1146/annurev-astro-082812-140951",
+      "source_url": "https://arxiv.org/abs/1412.2712",
+      "download_url": "https://arxiv.org/pdf/1412.2712",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1204.3552",
+      "title": "Star Formation in the Milky Way and Nearby Galaxies",
+      "authors_hint": "Robert C. Kennicutt Jr.; Neal J. Evans II",
+      "publication_year": 2012,
+      "topic_ids": [
+        "C2.08",
+        "C1.07",
+        "C3.07"
+      ],
+      "source_type": "review",
+      "arxiv_id": "1204.3552",
+      "doi": "10.1146/annurev-astro-081811-125610",
+      "source_url": "https://arxiv.org/abs/1204.3552",
+      "download_url": "https://arxiv.org/pdf/1204.3552",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-astro-ph-0407343",
+      "title": "Secular Evolution and the Formation of Pseudobulges in Disk Galaxies",
+      "authors_hint": "John Kormendy; Robert C. Kennicutt Jr.",
+      "publication_year": 2004,
+      "topic_ids": [
+        "C2.09",
+        "C2.06",
+        "C2.14",
+        "C5.15",
+        "C5.16"
+      ],
+      "source_type": "review",
+      "arxiv_id": "astro-ph/0407343",
+      "doi": "10.1146/annurev.astro.42.053102.134024",
+      "source_url": "https://arxiv.org/abs/astro-ph/0407343",
+      "download_url": "https://arxiv.org/pdf/astro-ph/0407343",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1804.03097",
+      "title": "The Connection between Galaxies and their Dark Matter Halos",
+      "authors_hint": "Risa H. Wechsler; Jeremy L. Tinker",
+      "publication_year": 2018,
+      "topic_ids": [
+        "C3.16",
+        "C2.04",
+        "C2.16",
+        "C3.06"
+      ],
+      "source_type": "review",
+      "arxiv_id": "1804.03097",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1804.03097",
+      "download_url": "https://arxiv.org/pdf/1804.03097",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-astro-ph-9611107",
+      "title": "A Universal Density Profile from Hierarchical Clustering",
+      "authors_hint": "Julio F. Navarro; Carlos S. Frenk; Simon D. M. White",
+      "publication_year": 1997,
+      "topic_ids": [
+        "C3.02",
+        "C3.06",
+        "C2.04"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "astro-ph/9611107",
+      "doi": "10.1086/304888",
+      "source_url": "https://arxiv.org/abs/astro-ph/9611107",
+      "download_url": "https://arxiv.org/pdf/astro-ph/9611107",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-astro-ph-0505010",
+      "title": "The cosmological simulation code GADGET-2",
+      "authors_hint": "Volker Springel",
+      "publication_year": 2005,
+      "topic_ids": [
+        "C3.11",
+        "C3.12",
+        "C4.05"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "astro-ph/0505010",
+      "doi": "10.1111/j.1365-2966.2005.09655.x",
+      "source_url": "https://arxiv.org/abs/astro-ph/0505010",
+      "download_url": "https://arxiv.org/pdf/astro-ph/0505010",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1807.06209",
+      "title": "Planck 2018 results. VI. Cosmological parameters",
+      "authors_hint": "Planck Collaboration",
+      "publication_year": 2020,
+      "topic_ids": [
+        "C3.17",
+        "C2.16",
+        "C3.14"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "1807.06209",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1807.06209",
+      "download_url": "https://arxiv.org/pdf/1807.06209",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1709.09180",
+      "title": "The Circumgalactic Medium",
+      "authors_hint": "Jason Tumlinson; Molly S. Peeples; Jessica K. Werk",
+      "publication_year": 2017,
+      "topic_ids": [
+        "C3.07",
+        "C5.14",
+        "C4.11"
+      ],
+      "source_type": "review",
+      "arxiv_id": "1709.09180",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1709.09180",
+      "download_url": "https://arxiv.org/pdf/1709.09180",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-astro-ph-0311352",
+      "title": "A New Non-Parametric Approach to Galaxy Morphological Classification",
+      "authors_hint": "Jennifer M. Lotz; Joel Primack; Piero Madau",
+      "publication_year": 2004,
+      "topic_ids": [
+        "C4.14",
+        "C4.01",
+        "C4.21"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "astro-ph/0311352",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/astro-ph/0311352",
+      "download_url": "https://arxiv.org/pdf/astro-ph/0311352",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-0804.4483",
+      "title": "Galaxy Zoo: Morphologies derived from visual inspection of galaxies from the Sloan Digital Sky Survey",
+      "authors_hint": "Chris Lintott et al.",
+      "publication_year": 2008,
+      "topic_ids": [
+        "C4.12",
+        "C4.01",
+        "C4.09"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "0804.4483",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/0804.4483",
+      "download_url": "https://arxiv.org/pdf/0804.4483",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1809.08239",
+      "title": "The optical morphologies of galaxies in the IllustrisTNG simulation: a comparison to Pan-STARRS observations",
+      "authors_hint": "Vicente Rodriguez-Gomez et al.",
+      "publication_year": 2019,
+      "topic_ids": [
+        "C4.20",
+        "C4.13",
+        "C4.14",
+        "C3.15",
+        "C5.17"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "1809.08239",
+      "doi": "10.1093/mnras/sty3345",
+      "source_url": "https://arxiv.org/abs/1809.08239",
+      "download_url": "https://arxiv.org/pdf/1809.08239",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-2210.01813",
+      "title": "The Dawes Review 10: The impact of deep learning for the analysis of galaxy surveys",
+      "authors_hint": "Marc Huertas-Company; François Lanusse",
+      "publication_year": 2023,
+      "topic_ids": [
+        "C4.10",
+        "C4.17",
+        "C4.18",
+        "C5.18",
+        "C5.19"
+      ],
+      "source_type": "review",
+      "arxiv_id": "2210.01813",
+      "doi": "10.1017/pasa.2022.55",
+      "source_url": "https://arxiv.org/abs/2210.01813",
+      "download_url": "https://arxiv.org/pdf/2210.01813",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1412.1482",
+      "title": "Overview of the SDSS-IV MaNGA Survey: Mapping Nearby Galaxies at Apache Point Observatory",
+      "authors_hint": "Kevin Bundy et al.",
+      "publication_year": 2015,
+      "topic_ids": [
+        "C4.04",
+        "C4.15",
+        "C4.19"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "1412.1482",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1412.1482",
+      "download_url": "https://arxiv.org/pdf/1412.1482",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1407.7040",
+      "title": "The EAGLE project: Simulating the evolution and assembly of galaxies and their environments",
+      "authors_hint": "Joop Schaye et al.",
+      "publication_year": 2015,
+      "topic_ids": [
+        "C4.05",
+        "C3.12",
+        "C3.07",
+        "C5.17"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "1407.7040",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1407.7040",
+      "download_url": "https://arxiv.org/pdf/1407.7040",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1901.10203",
+      "title": "Simba: Cosmological Simulations with Black Hole Growth and Feedback",
+      "authors_hint": "Romeel Davé et al.",
+      "publication_year": 2019,
+      "topic_ids": [
+        "C4.05",
+        "C3.09",
+        "C2.10",
+        "C5.08"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "1901.10203",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1901.10203",
+      "download_url": "https://arxiv.org/pdf/1901.10203",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-1702.06148",
+      "title": "FIRE-2 Simulations: Physics versus Numerics in Galaxy Formation",
+      "authors_hint": "Philip F. Hopkins et al.",
+      "publication_year": 2018,
+      "topic_ids": [
+        "C4.05",
+        "C3.12",
+        "C2.10"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "1702.06148",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/1702.06148",
+      "download_url": "https://arxiv.org/pdf/1702.06148",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-2210.01110",
+      "title": "The JWST Hubble Sequence: The Rest-Frame Optical Evolution of Galaxy Structure at 1.5 < z < 8",
+      "authors_hint": "Leonardo Ferreira et al.",
+      "publication_year": 2023,
+      "topic_ids": [
+        "C5.02",
+        "C5.03",
+        "C5.04",
+        "C4.08",
+        "C4.21"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "2210.01110",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/2210.01110",
+      "download_url": "https://arxiv.org/pdf/2210.01110",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-2402.01314",
+      "title": "The first quenched galaxies, when and how?",
+      "authors_hint": "Lizhi Xie et al.",
+      "publication_year": 2024,
+      "topic_ids": [
+        "C5.06",
+        "C5.08",
+        "C3.13"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "2402.01314",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/2402.01314",
+      "download_url": "https://arxiv.org/pdf/2402.01314",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-2601.04314",
+      "title": "The early Universe with JWST and ALMA",
+      "authors_hint": "Rodrigo Herrera-Camus et al.",
+      "publication_year": 2026,
+      "topic_ids": [
+        "C5.01",
+        "C5.02",
+        "C5.05",
+        "C5.07",
+        "C4.11"
+      ],
+      "source_type": "review",
+      "arxiv_id": "2601.04314",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/2601.04314",
+      "download_url": "https://arxiv.org/pdf/2601.04314",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    },
+    {
+      "document_id": "arxiv-2604.08682",
+      "title": "The Hubble sequence in JWST CEERS from unbiased galaxy morphologies",
+      "authors_hint": "See arXiv author list",
+      "publication_year": 2026,
+      "topic_ids": [
+        "C5.02",
+        "C5.04",
+        "C4.21"
+      ],
+      "source_type": "research_paper",
+      "arxiv_id": "2604.08682",
+      "doi": null,
+      "source_url": "https://arxiv.org/abs/2604.08682",
+      "download_url": "https://arxiv.org/pdf/2604.08682",
+      "format": "pdf",
+      "license": null,
+      "rights_review_required": true,
+      "selection": "curated"
+    }
+  ],
+  "scientific_websites": [
+    {
+      "group": "observatories",
+      "name": "Hubble",
+      "url": "https://science.nasa.gov/mission/hubble/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "JWST",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "ALMA",
+      "url": "https://www.almaobservatory.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "Euclid",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "Vera C. Rubin Observatory",
+      "url": "https://rubinobservatory.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "Nancy Grace Roman Space Telescope",
+      "url": "https://roman.gsfc.nasa.gov/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "VLT",
+      "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "ELT",
+      "url": "https://elt.eso.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "observatories",
+      "name": "SKA",
+      "url": "https://www.skao.int/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "SDSS",
+      "url": "https://www.sdss.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "Galaxy Zoo",
+      "url": "https://data.galaxyzoo.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "MaNGA",
+      "url": "https://www.sdss4.org/dr17/manga/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "CANDELS",
+      "url": "https://archive.stsci.edu/prepds/candels/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "COSMOS",
+      "url": "https://cosmos.astro.caltech.edu/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "COSMOS-Web",
+      "url": "https://cosmos.astro.caltech.edu/page/cosmosweb",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "CEERS",
+      "url": "https://ceers.github.io/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "JADES",
+      "url": "https://jades-survey.github.io/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "GAMA",
+      "url": "https://www.gama-survey.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "KiDS",
+      "url": "https://kids.strw.leidenuniv.nl/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "DES",
+      "url": "https://www.darkenergysurvey.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "surveys",
+      "name": "DECaLS",
+      "url": "https://www.legacysurvey.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "simulations",
+      "name": "IllustrisTNG",
+      "url": "https://www.tng-project.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "simulations",
+      "name": "EAGLE",
+      "url": "https://eagle.strw.leidenuniv.nl/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "simulations",
+      "name": "SIMBA",
+      "url": "https://simba.roe.ac.uk/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "simulations",
+      "name": "FIRE",
+      "url": "https://fire.northwestern.edu/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "simulations",
+      "name": "Millennium Simulation",
+      "url": "https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "arXiv API",
+      "url": "https://info.arxiv.org/help/api/index.html",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "NASA ADS",
+      "url": "https://ui.adsabs.harvard.edu/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "SciX",
+      "url": "https://scixplorer.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "OpenAlex",
+      "url": "https://openalex.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "Crossref",
+      "url": "https://www.crossref.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "NED",
+      "url": "https://ned.ipac.caltech.edu/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "SIMBAD",
+      "url": "https://simbad.cds.unistra.fr/simbad/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "VizieR",
+      "url": "https://vizier.cds.unistra.fr/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "literature_and_archives",
+      "name": "MAST",
+      "url": "https://archive.stsci.edu/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "Astropy",
+      "url": "https://docs.astropy.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "Photutils",
+      "url": "https://photutils.readthedocs.io/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "GALFIT",
+      "url": "https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "statmorph",
+      "url": "https://statmorph.readthedocs.io/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "yt",
+      "url": "https://yt-project.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "GADGET",
+      "url": "https://wwwmpa.mpa-garching.mpg.de/gadget/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "AREPO",
+      "url": "https://arepo-code.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "scientific_software",
+      "name": "SWIFT",
+      "url": "https://swift.strw.leidenuniv.nl/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "additional_reading",
+      "name": "OpenStax Astronomy 2e",
+      "url": "https://openstax.org/details/books/astronomy-2e",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "additional_reading",
+      "name": "Dynamics and Astrophysics of Galaxies (Jo Bovy)",
+      "url": "https://galaxiesbook.org/",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "additional_reading",
+      "name": "Conselice review publisher",
+      "url": "https://doi.org/10.1146/annurev-astro-081913-040037",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "additional_reading",
+      "name": "Somerville and Davé review publisher",
+      "url": "https://doi.org/10.1146/annurev-astro-082812-140951",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    },
+    {
+      "group": "additional_reading",
+      "name": "Dawes review publisher",
+      "url": "https://doi.org/10.1017/pasa.2022.55",
+      "action": "reference_only",
+      "note": "Review access conditions and select specific documents before ingestion."
+    }
+  ],
+  "manual_books": [
+    {
+      "title": "Galactic Dynamics",
+      "authors": "Binney & Tremaine",
+      "action": "manual_licensed_acquisition"
+    },
+    {
+      "title": "Galaxy Formation and Evolution",
+      "authors": "Mo, van den Bosch & White",
+      "action": "manual_licensed_acquisition"
+    },
+    {
+      "title": "Galaxies in the Universe: An Introduction",
+      "authors": "Sparke & Gallagher",
+      "action": "manual_licensed_acquisition"
+    },
+    {
+      "title": "An Introduction to Modern Astrophysics",
+      "authors": "Carroll & Ostlie",
+      "action": "manual_licensed_acquisition"
+    },
+    {
+      "title": "Extragalactic Astronomy and Cosmology",
+      "authors": "Peter Schneider",
+      "action": "manual_licensed_acquisition"
+    }
+  ],
+  "engineering_websites": [
+    {
+      "name": "FastAPI",
+      "url": "https://fastapi.tiangolo.com/",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Streamlit",
+      "url": "https://docs.streamlit.io/",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "ChromaDB",
+      "url": "https://docs.trychroma.com/",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Gemini API",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Google AI Studio quotas",
+      "url": "https://aistudio.google.com/rate-limit",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Ollama",
+      "url": "https://docs.ollama.com/",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Introduction to Information Retrieval",
+      "url": "https://nlp.stanford.edu/IR-book/",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Hands-On Large Language Models",
+      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "AI Engineering",
+      "url": "https://github.com/chiphuyen/aie-book",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Hands-On Machine Learning",
+      "url": "https://github.com/ageron/handson-ml3",
+      "action": "reference_only_do_not_index"
+    },
+    {
+      "name": "Hands-On LLM Serving",
+      "url": "https://github.com/orca3/llm-model-serving",
+      "action": "reference_only_do_not_index"
+    }
+  ]
+}
