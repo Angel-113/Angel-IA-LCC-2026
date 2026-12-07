@@ -5,10 +5,9 @@ from uuid import uuid4
 import pytest
 from fastapi.testclient import TestClient
 
-from app.dependencies import build_services
 from app.application.errors import InvalidDocument, QuotaExceeded, RequestConflict
-from app.dependencies import Services
-from app.main import app, create_app
+from app.dependencies import Services, build_services
+from app.main import create_app
 from contracts.schemas import (
     Citation,
     ConversationDetail,

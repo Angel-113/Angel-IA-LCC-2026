@@ -5,7 +5,10 @@ import pytest
 
 from app.config import load_settings
 from app.infrastructure.rate_limit import (
-    EmbeddingRateLimiter, call_embedding, estimate_tokens, quota_hint,
+    EmbeddingRateLimiter,
+    call_embedding,
+    estimate_tokens,
+    quota_hint,
 )
 
 

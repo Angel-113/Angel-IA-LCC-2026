@@ -1,24 +1,48 @@
 """Google AI Studio adapters. No API key or model name in source code."""
 import json
+import logging
 import math
+from time import perf_counter
 
 import httpx
-
 from google import genai
 from google.genai import errors, types
 from pydantic import BaseModel, ValidationError
 
 from app.application.errors import ModelServiceFailed, ProcessingTimeout, QuotaExceeded
+from app.application.quota import QuotaNotice
+from app.infrastructure.daily_budget import seconds_until_reset
+from app.infrastructure.rate_limit import (
+    EmbeddingRateLimiter,
+    _objects,
+    call_embedding,
+    estimate_tokens,
+    quota_hint,
+    quota_metadata,
+)
 from contracts.backend_ports import Context, Draft
-from app.infrastructure.rate_limit import EmbeddingRateLimiter, call_embedding, estimate_tokens
+
+logger = logging.getLogger('uvicorn.error.galmorph.google')
 
 
-def _call(fn, **kwargs):
+def _call(fn, *, operation, **kwargs):
     try:
         return fn(**kwargs)
     except errors.APIError as exc:
         if exc.code == 429:
-            raise QuotaExceeded() from exc
+            daily, delay = quota_hint(exc)
+            zero = any(str(obj.get(key, '')) == '0'
+                       for obj in _objects(getattr(exc, 'details', None))
+                       for key in ('quotaValue', 'quota_value'))
+            kind = 'zero' if zero else 'daily' if daily else 'temporary'
+            if kind == 'daily' and not delay:
+                delay = seconds_until_reset()
+            if kind == 'zero' and not delay:
+                delay = 60
+            quota_id, metric, limit = quota_metadata(exc)
+            logger.warning('Google quota: model=%s operation=%s kind=%s quota_id=%s metric=%s limit=%s retry_after=%.1fs',
+                           kwargs.get('model'), operation, kind, quota_id, metric, limit, delay)
+            raise QuotaNotice(operation, kind, math.ceil(delay)) from exc
         if exc.code in (408, 504):
             raise ProcessingTimeout() from exc
         raise ModelServiceFailed() from exc
@@ -31,10 +55,11 @@ def _call(fn, **kwargs):
 class GoogleEmbedder:
     def __init__(self, client: genai.Client, model: str, batch_size: int,
                  *, rpm=80, tpm=24000, max_retries=3, base_delay=5.0,
-                 max_delay=90.0, limiter=None):
+                 max_delay=90.0, limiter=None, daily_budget=None):
         self.client, self.model, self.batch_size = client, model, batch_size
         self.limiter = limiter if limiter is not None else EmbeddingRateLimiter(rpm, tpm)
         self.max_retries, self.base_delay, self.max_delay = max_retries, base_delay, max_delay
+        self.daily_budget = daily_budget
 
     def _batches(self, texts):
         # Apply limits to the actual strings sent, including retrieval prefixes.
@@ -66,11 +91,13 @@ class GoogleEmbedder:
         vectors = []
         for batch, tokens in self._batches(texts):
             result = call_embedding(
-                lambda: _call(self.client.models.embed_content, model=self.model,
+                lambda: _call(self.client.models.embed_content, operation="embedding", model=self.model,
                               contents=batch, config=config),
                 self.limiter, len(batch), tokens, quota_error=QuotaExceeded,
                 max_retries=self.max_retries, base_delay=self.base_delay,
                 max_delay=self.max_delay,
+                before_attempt=(lambda: self.daily_budget.charge(len(batch), query=query))
+                    if self.daily_budget is not None else None,
             )
             received = [list(e.values or []) for e in (result.embeddings or [])]
             if len(received) != len(batch) or any(
@@ -82,10 +109,15 @@ class GoogleEmbedder:
 
     def embed_documents(self, texts):
         vectors = []
+        if texts and self.daily_budget is not None:
+            self.daily_budget.preflight(len(texts))
         # Embedding 2 can aggregate multiple inputs; use separate calls for it.
         batch = self.batch_size if self.model.removeprefix("models/") == "gemini-embedding-001" else 1
         for i in range(0, len(texts), batch):
+            start = perf_counter()
             vectors.extend(self._embed(texts[i:i + batch], query=False))
+            logger.info('Embedding progress: %d/%d chunks (batch %.2fs)',
+                        len(vectors), len(texts), perf_counter() - start)
         return vectors
 
     def embed_query(self, text):
@@ -109,20 +141,32 @@ No inventes detalles ni presentes similitud semántica como prueba científica."
 
 
 class GeminiGenerator:
-    def __init__(self, client: genai.Client, model: str):
+    def __init__(self, client: genai.Client, model: str, *, rpm=12, tpm=200000,
+                 max_retries=3, base_delay=5.0, max_delay=90.0, limiter=None):
         self.client, self.model = client, model
+        self.limiter = limiter if limiter is not None else EmbeddingRateLimiter(rpm, tpm)
+        self.max_retries, self.base_delay, self.max_delay = max_retries, base_delay, max_delay
 
     def generate(self, context: Context) -> Draft:
         data = {"question": context.question, "evidence": [
             {"number": i, "text": e.chunk.text} for i, e in enumerate(context.evidence, 1)
         ]}
-        result = _call(self.client.models.generate_content, model=self.model,
-                       contents=json.dumps(data, ensure_ascii=False),
-                       config=types.GenerateContentConfig(
-                           system_instruction=SYSTEM,
-                           response_mime_type="application/json",
-                           response_schema=ModelAnswer,
-                       ))
+        payload = json.dumps(data, ensure_ascii=False)
+        tokens = estimate_tokens(SYSTEM) + estimate_tokens(payload) + 256
+        if tokens > self.limiter.tpm:
+            raise ModelServiceFailed('Generation input exceeds local TPM budget.')
+        config = types.GenerateContentConfig(
+            system_instruction=SYSTEM,
+            response_mime_type='application/json',
+            response_schema=ModelAnswer,
+        )
+        result = call_embedding(
+            lambda: _call(self.client.models.generate_content, operation='generation',
+                          model=self.model, contents=payload, config=config),
+            self.limiter, 1, tokens, quota_error=QuotaExceeded,
+            max_retries=self.max_retries, base_delay=self.base_delay,
+            max_delay=self.max_delay, operation='generation',
+        )
         try:
             parsed = ModelAnswer.model_validate_json(result.text or "")
         except (ValidationError, ValueError) as exc:

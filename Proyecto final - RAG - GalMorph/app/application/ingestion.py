@@ -2,6 +2,7 @@
 import logging
 from datetime import UTC, datetime
 from pathlib import Path
+from time import perf_counter
 from uuid import uuid4
 
 from pypdf import PdfReader
@@ -10,7 +11,7 @@ from app.application.errors import InvalidDocument, StorageUnavailable
 from contracts.backend_ports import Chunk, DocumentSource, Section
 from contracts.schemas import DocumentSummary, UploadResponse
 
-logger = logging.getLogger(__name__)
+logger = logging.getLogger("uvicorn.error.galmorph.ingestion")
 
 
 def parse(source: DocumentSource) -> list[Section]:
@@ -50,10 +51,17 @@ class IngestionService:
 
     def index(self, source: DocumentSource):
         doc_id = uuid4()
-        chunks = split(doc_id, source, parse(source), self.chunk_words, self.chunk_overlap)
+        start = perf_counter()
+        sections = parse(source)
+        logger.info('Document %s: extracted %d sections in %.2fs', source.filename, len(sections), perf_counter() - start)
+        chunks = split(doc_id, source, sections, self.chunk_words, self.chunk_overlap)
+        logger.info('Document %s: generated %d chunks', source.filename, len(chunks))
         if not chunks:
             raise InvalidDocument("No extractable text (OCR is not implemented).")
+        embedded = perf_counter()
         vectors = self.embedder.embed_documents([c.text for c in chunks])
+        logger.info('Document %s: embedding completed in %.2fs', source.filename, perf_counter() - embedded)
+        stored = perf_counter()
         try:
             self.store.upsert(chunks, vectors)
         except StorageUnavailable:
@@ -63,6 +71,8 @@ class IngestionService:
             except StorageUnavailable:
                 logger.warning("Unable to remove a partially indexed document.")
             raise
+        logger.info('Document %s: indexed %d chunks; storage %.2fs; total %.2fs',
+                    source.filename, len(chunks), perf_counter() - stored, perf_counter() - start)
         return UploadResponse(status="indexed", document=DocumentSummary(
             document_id=doc_id, filename=source.filename, category=source.category,
             chunk_count=len(chunks), indexed_at=datetime.now(UTC)))
