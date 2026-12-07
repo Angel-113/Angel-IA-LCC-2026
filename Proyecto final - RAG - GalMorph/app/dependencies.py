@@ -4,11 +4,7 @@ from dataclasses import dataclass
 
 from app.application.errors import NotConfigured
 from app.config import load_settings
-from contracts.backend_ports import (
-    ConversationRepository,
-    IngestionEngine,
-    RagOrchestrator,
-)
+from contracts.backend_ports import ConversationRepository, IngestionEngine, RagOrchestrator
 
 
 @dataclass(frozen=True)
@@ -46,17 +42,19 @@ def build_services() -> Services:
     import chromadb
     from google import genai
     from google.genai import types
-
     from app.application.ingestion import IngestionService
     from app.application.orchestrator import Orchestrator
     from app.domain.retrieval import RetrievalEngine
     from app.domain.validator import CitationValidator
     from app.infrastructure.chroma_store import ChromaVectorStore
-    from app.infrastructure.google_ai import GeminiGenerator, GoogleEmbedder
+    from app.infrastructure.google_ai import GoogleEmbedder, GeminiGenerator
     from app.infrastructure.memory_repository import MemoryConversationRepository
 
     client = genai.Client(api_key=config.api_key,
-                          http_options=types.HttpOptions(timeout=config.timeout_ms))
+                          http_options=types.HttpOptions(
+                              timeout=config.timeout_ms,
+                              retry_options=types.HttpRetryOptions(attempts=1),
+                          ))
     chroma = chromadb.PersistentClient(path=str(config.chroma_path))
     collection = chroma.get_or_create_collection(
         name=config.collection, embedding_function=None,
@@ -68,7 +66,12 @@ def build_services() -> Services:
     if (collection.configuration.get("hnsw") or {}).get("space") != "cosine":
         raise ValueError("Collection is not a cosine index. Choose a fresh collection.")
     store = ChromaVectorStore(collection)
-    embedder = GoogleEmbedder(client, config.embedding_model, config.batch_size)
+    embedder = GoogleEmbedder(
+        client, config.embedding_model, config.batch_size,
+        rpm=config.embedding_rpm, tpm=config.embedding_tpm,
+        max_retries=config.max_retries, base_delay=config.retry_base_delay,
+        max_delay=config.retry_max_delay,
+    )
     repository = MemoryConversationRepository()
     orchestrator = Orchestrator(
         RetrievalEngine(embedder, store), GeminiGenerator(client, config.generation_model),

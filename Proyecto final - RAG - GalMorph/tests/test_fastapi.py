@@ -5,6 +5,7 @@ from uuid import uuid4
 import pytest
 from fastapi.testclient import TestClient
 
+from app.dependencies import build_services
 from app.application.errors import InvalidDocument, QuotaExceeded, RequestConflict
 from app.dependencies import Services
 from app.main import app, create_app
@@ -295,8 +296,15 @@ def test_health_and_openapi(client):
     } <= routes.keys()
 
 
-def test_unconfigured():
-    with TestClient(app) as client:
-        assert client.get("/health").json() == {"status": "ok", "configured": False}
+def test_unconfigured(monkeypatch):
+    monkeypatch.setenv("GOOGLE_API_KEY", "")
+    services = build_services()
+    with TestClient(create_app(services)) as client:
+        assert client.get("/health").json() == {
+            "status": "ok",
+            "configured": False,
+        }
+
         assert client.get("/ready").status_code == 503
+
         assert client.post("/query", json={"question": "x"}).status_code == 503

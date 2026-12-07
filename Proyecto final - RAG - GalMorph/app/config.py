@@ -25,6 +25,11 @@ class Settings:
     min_similarity: float
     context_chars: int
     timeout_ms: int
+    embedding_rpm: int = 80
+    embedding_tpm: int = 24000
+    max_retries: int = 3
+    retry_base_delay: float = 5.0
+    retry_max_delay: float = 90.0
 
 
 def load_settings() -> Settings:
@@ -42,6 +47,11 @@ def load_settings() -> Settings:
         min_similarity=float(env.get("GALMORPH_MIN_SIMILARITY", "0.50")),
         context_chars=int(env.get("GALMORPH_CONTEXT_CHARS", "30000")),
         timeout_ms=int(env.get("GALMORPH_GOOGLE_TIMEOUT_MS", "60000")),
+        embedding_rpm=int(env.get("GALMORPH_EMBEDDING_RPM", "80")),
+        embedding_tpm=int(env.get("GALMORPH_EMBEDDING_TPM", "24000")),
+        max_retries=int(env.get("GALMORPH_MAX_RETRIES", "3")),
+        retry_base_delay=float(env.get("GALMORPH_RETRY_BASE_DELAY", "5")),
+        retry_max_delay=float(env.get("GALMORPH_RETRY_MAX_DELAY", "90")),
     )
     if not 0 <= settings.chunk_overlap < settings.chunk_words <= 500:
         raise ValueError("Invalid chunk size or overlap.")
@@ -51,4 +61,10 @@ def load_settings() -> Settings:
         raise ValueError("Invalid batch size, context budget or timeout.")
     if not settings.generation_model or not settings.embedding_model or not settings.collection:
         raise ValueError("Model and collection names must not be empty.")
+    if not 1 <= settings.embedding_rpm or not 1 <= settings.embedding_tpm:
+        raise ValueError("Embedding RPM and TPM must be positive.")
+    if not 0 <= settings.max_retries <= 8:
+        raise ValueError("GALMORPH_MAX_RETRIES must be between 0 and 8.")
+    if not 0 < settings.retry_base_delay <= settings.retry_max_delay <= 300:
+        raise ValueError("Invalid embedding retry delays (maximum 300 seconds).")
     return settings

@@ -3,12 +3,14 @@ import json
 import math
 
 import httpx
+
 from google import genai
 from google.genai import errors, types
 from pydantic import BaseModel, ValidationError
 
 from app.application.errors import ModelServiceFailed, ProcessingTimeout, QuotaExceeded
 from contracts.backend_ports import Context, Draft
+from app.infrastructure.rate_limit import EmbeddingRateLimiter, call_embedding, estimate_tokens
 
 
 def _call(fn, **kwargs):
@@ -27,8 +29,27 @@ def _call(fn, **kwargs):
 
 
 class GoogleEmbedder:
-    def __init__(self, client: genai.Client, model: str, batch_size: int):
+    def __init__(self, client: genai.Client, model: str, batch_size: int,
+                 *, rpm=80, tpm=24000, max_retries=3, base_delay=5.0,
+                 max_delay=90.0, limiter=None):
         self.client, self.model, self.batch_size = client, model, batch_size
+        self.limiter = limiter if limiter is not None else EmbeddingRateLimiter(rpm, tpm)
+        self.max_retries, self.base_delay, self.max_delay = max_retries, base_delay, max_delay
+
+    def _batches(self, texts):
+        # Apply limits to the actual strings sent, including retrieval prefixes.
+        batch, tokens = [], 0
+        for text in texts:
+            cost = estimate_tokens(text)
+            if cost > self.limiter.tpm:
+                raise ModelServiceFailed("Single embedding input exceeds local TPM budget.")
+            if batch and (len(batch) >= self.limiter.rpm or tokens + cost > self.limiter.tpm):
+                yield batch, tokens
+                batch, tokens = [], 0
+            batch.append(text)
+            tokens += cost
+        if batch:
+            yield batch, tokens
 
     def _embed(self, texts, query: bool):
         model = self.model.removeprefix("models/")
@@ -42,12 +63,21 @@ class GoogleEmbedder:
             texts = [("task: search result | query: " if query else "title: none | text: ") + t for t in texts]
         else:
             raise ModelServiceFailed("Unsupported embedding model; configure the adapter.")
-        result = _call(self.client.models.embed_content, model=self.model,
-                       contents=list(texts), config=config)
-        vectors = [list(e.values or []) for e in (result.embeddings or [])]
-        if len(vectors) != len(texts) or any(not v or not all(math.isfinite(x) for x in v)
-                                             for v in vectors):
-            raise ModelServiceFailed("Invalid embedding response.")
+        vectors = []
+        for batch, tokens in self._batches(texts):
+            result = call_embedding(
+                lambda: _call(self.client.models.embed_content, model=self.model,
+                              contents=batch, config=config),
+                self.limiter, len(batch), tokens, quota_error=QuotaExceeded,
+                max_retries=self.max_retries, base_delay=self.base_delay,
+                max_delay=self.max_delay,
+            )
+            received = [list(e.values or []) for e in (result.embeddings or [])]
+            if len(received) != len(batch) or any(
+                not v or not all(math.isfinite(x) for x in v) for v in received
+            ):
+                raise ModelServiceFailed("Invalid embedding response.")
+            vectors.extend(received)
         return vectors
 
     def embed_documents(self, texts):
