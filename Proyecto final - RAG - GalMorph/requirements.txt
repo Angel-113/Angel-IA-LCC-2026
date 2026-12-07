@@ -16,3 +16,8 @@ google-genai
 pydantic>=2,<3
 pypdf
 python-dotenv
+
+# Dev dependencies
+pytest
+ruff
+mypy

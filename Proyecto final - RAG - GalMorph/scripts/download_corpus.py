@@ -8,21 +8,21 @@ Thank you to arXiv for use of its open access interoperability.
 from __future__ import annotations
 
 import argparse
-from collections import Counter
-from datetime import datetime, timezone
 import hashlib
 import json
-from pathlib import Path
 import re
 import sys
 import time
-from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
+from collections import Counter
+from datetime import UTC, datetime
+from io import BytesIO
+from pathlib import Path
+from urllib.parse import urlparse
 
 import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
-from io import BytesIO
 
 HERE = Path(__file__).resolve().parent
 FOLDERS = dict(
@@ -52,7 +52,7 @@ def write_json(path, value):
 
 
 def utcnow():
-    return datetime.now(timezone.utc).isoformat()
+    return datetime.now(UTC).isoformat()
 
 
 def sha256(data):

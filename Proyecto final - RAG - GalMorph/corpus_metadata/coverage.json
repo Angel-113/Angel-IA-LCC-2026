@@ -1,0 +1,437 @@
+{
+  "C1.01": {
+    "name": "Extragalactic astronomy",
+    "scope": "History, terminology and scientific objectives",
+    "tagged_documents": 1
+  },
+  "C1.02": {
+    "name": "Galaxy classification",
+    "scope": "Hubble sequence, de Vaucouleurs classification, morphological types",
+    "tagged_documents": 2
+  },
+  "C1.03": {
+    "name": "Galactic anatomy",
+    "scope": "Disks, bulges, bars, spiral arms, stellar halos and rings",
+    "tagged_documents": 1
+  },
+  "C1.04": {
+    "name": "Galactic composition",
+    "scope": "Stars, gas, dust, dark matter and central black holes",
+    "tagged_documents": 1
+  },
+  "C1.05": {
+    "name": "Fundamental astrophysics",
+    "scope": "Gravitation, radiation, thermodynamics and fluid dynamics",
+    "tagged_documents": 0
+  },
+  "C1.06": {
+    "name": "Stellar populations",
+    "scope": "Stellar evolution, metallicity, stellar ages and initial mass functions",
+    "tagged_documents": 0
+  },
+  "C1.07": {
+    "name": "Interstellar medium",
+    "scope": "Molecular, atomic and ionized gas, dust and interstellar radiation",
+    "tagged_documents": 1
+  },
+  "C1.08": {
+    "name": "Galactic physical properties",
+    "scope": "Mass, luminosity, size, color, velocity dispersion and angular momentum",
+    "tagged_documents": 1
+  },
+  "C1.09": {
+    "name": "Observational astronomy",
+    "scope": "Photometry, spectroscopy, electromagnetic spectrum and astronomical imaging",
+    "tagged_documents": 2
+  },
+  "C1.10": {
+    "name": "Fundamental cosmology",
+    "scope": "Cosmic expansion, redshift, lookback time and cosmological distances",
+    "tagged_documents": 1
+  },
+  "C1.11": {
+    "name": "Galactic environments",
+    "scope": "Field galaxies, groups, clusters, filaments and voids",
+    "tagged_documents": 1
+  },
+  "C1.12": {
+    "name": "Astronomical mathematics",
+    "scope": "Units, coordinate systems, statistical distributions and measurement uncertainty",
+    "tagged_documents": 1
+  },
+  "C2.01": {
+    "name": "Galaxy formation",
+    "scope": "Gravitational collapse, gas cooling and protogalaxies",
+    "tagged_documents": 2
+  },
+  "C2.02": {
+    "name": "Hierarchical structure formation",
+    "scope": "Dark matter halos, halo assembly and galaxy mergers",
+    "tagged_documents": 2
+  },
+  "C2.03": {
+    "name": "Galactic dynamics",
+    "scope": "Stellar orbits, gravitational potentials and rotation curves",
+    "tagged_documents": 1
+  },
+  "C2.04": {
+    "name": "Dark matter in galaxies",
+    "scope": "Dark matter halos and observational evidence",
+    "tagged_documents": 4
+  },
+  "C2.05": {
+    "name": "Disk formation",
+    "scope": "Angular momentum conservation, gas accretion and rotational support",
+    "tagged_documents": 1
+  },
+  "C2.06": {
+    "name": "Spiral structure",
+    "scope": "Density wave theory and transient spiral structures",
+    "tagged_documents": 1
+  },
+  "C2.07": {
+    "name": "Galactic mergers",
+    "scope": "Major and minor mergers, tidal interactions and merger remnants",
+    "tagged_documents": 2
+  },
+  "C2.08": {
+    "name": "Star formation",
+    "scope": "Molecular clouds, star formation rates and Kennicutt–Schmidt relation",
+    "tagged_documents": 1
+  },
+  "C2.09": {
+    "name": "Secular evolution",
+    "scope": "Internal instabilities, bars and redistribution of angular momentum",
+    "tagged_documents": 1
+  },
+  "C2.10": {
+    "name": "Galactic feedback",
+    "scope": "Stellar winds, supernova feedback and AGN feedback",
+    "tagged_documents": 4
+  },
+  "C2.11": {
+    "name": "Star formation quenching",
+    "scope": "Gas depletion, starvation and suppression of star formation",
+    "tagged_documents": 1
+  },
+  "C2.12": {
+    "name": "Environmental evolution",
+    "scope": "Ram-pressure stripping, tidal stripping and galaxy harassment",
+    "tagged_documents": 2
+  },
+  "C2.13": {
+    "name": "Galactic chemical evolution",
+    "scope": "Nucleosynthesis, chemical enrichment and metallicity gradients",
+    "tagged_documents": 0
+  },
+  "C2.14": {
+    "name": "Morphological transformation",
+    "scope": "Physical mechanisms connecting different galaxy populations",
+    "tagged_documents": 4
+  },
+  "C2.15": {
+    "name": "Galaxy scaling relations",
+    "scope": "Tully–Fisher, Faber–Jackson, fundamental plane and mass–size relations",
+    "tagged_documents": 0
+  },
+  "C2.16": {
+    "name": "Cosmological framework",
+    "scope": "ΛCDM, cosmic structure formation and galaxy–halo connections",
+    "tagged_documents": 4
+  },
+  "C3.01": {
+    "name": "Advanced galactic dynamics",
+    "scope": "Collisionless Boltzmann equation, Jeans equations and distribution functions",
+    "tagged_documents": 0
+  },
+  "C3.02": {
+    "name": "Gravitational potentials",
+    "scope": "NFW, Hernquist, Plummer and Miyamoto–Nagai models",
+    "tagged_documents": 1
+  },
+  "C3.03": {
+    "name": "Disk stability",
+    "scope": "Toomre stability criterion, gravitational instabilities and fragmentation",
+    "tagged_documents": 0
+  },
+  "C3.04": {
+    "name": "Orbital dynamics",
+    "scope": "Resonances, epicyclic approximation and chaotic orbits",
+    "tagged_documents": 0
+  },
+  "C3.05": {
+    "name": "Angular momentum evolution",
+    "scope": "Tidal torque theory, angular momentum transfer and disk assembly",
+    "tagged_documents": 0
+  },
+  "C3.06": {
+    "name": "Dark matter halo evolution",
+    "scope": "Halo mass functions, concentration, substructure and merger trees",
+    "tagged_documents": 2
+  },
+  "C3.07": {
+    "name": "Baryonic physics",
+    "scope": "Radiative cooling, gas accretion, turbulence and multiphase media",
+    "tagged_documents": 4
+  },
+  "C3.08": {
+    "name": "Astrophysical hydrodynamics",
+    "scope": "Euler equations, shocks and magnetohydrodynamics",
+    "tagged_documents": 0
+  },
+  "C3.09": {
+    "name": "Black hole–galaxy coevolution",
+    "scope": "Accretion, AGN feedback and black hole scaling relations",
+    "tagged_documents": 1
+  },
+  "C3.10": {
+    "name": "Advanced stellar population modeling",
+    "scope": "Spectral synthesis, population synthesis and star formation histories",
+    "tagged_documents": 0
+  },
+  "C3.11": {
+    "name": "Numerical gravitational dynamics",
+    "scope": "N-body methods, particle-mesh methods and tree algorithms",
+    "tagged_documents": 1
+  },
+  "C3.12": {
+    "name": "Computational hydrodynamics",
+    "scope": "SPH, adaptive mesh refinement and moving-mesh methods",
+    "tagged_documents": 3
+  },
+  "C3.13": {
+    "name": "Semi-analytical galaxy models",
+    "scope": "Galaxy populations, merger trees and baryonic prescriptions",
+    "tagged_documents": 2
+  },
+  "C3.14": {
+    "name": "Cosmological perturbation theory",
+    "scope": "Density perturbations, power spectra and structure growth",
+    "tagged_documents": 1
+  },
+  "C3.15": {
+    "name": "Radiative transfer",
+    "scope": "Dust attenuation, scattering, emission and synthetic observations",
+    "tagged_documents": 1
+  },
+  "C3.16": {
+    "name": "Galaxy–halo connection",
+    "scope": "Halo occupation distributions, abundance matching and assembly bias",
+    "tagged_documents": 1
+  },
+  "C3.17": {
+    "name": "Statistical cosmology",
+    "scope": "Bayesian inference, MCMC and cosmological parameter estimation",
+    "tagged_documents": 1
+  },
+  "C3.18": {
+    "name": "Alternative gravitational frameworks",
+    "scope": "MOND and other alternatives to standard dark matter explanations",
+    "tagged_documents": 0
+  },
+  "C4.01": {
+    "name": "Observational galaxy morphology",
+    "scope": "Identification and measurement of galactic structures",
+    "tagged_documents": 3
+  },
+  "C4.02": {
+    "name": "Galaxy evolution",
+    "scope": "Evolutionary mechanisms across cosmic epochs",
+    "tagged_documents": 0
+  },
+  "C4.03": {
+    "name": "Galactic archaeology",
+    "scope": "Reconstruction of galactic evolutionary histories",
+    "tagged_documents": 0
+  },
+  "C4.04": {
+    "name": "Extragalactic spectroscopy",
+    "scope": "Chemical composition, redshift and kinematics",
+    "tagged_documents": 1
+  },
+  "C4.05": {
+    "name": "Computational astrophysics",
+    "scope": "Numerical simulation of astrophysical systems",
+    "tagged_documents": 4
+  },
+  "C4.06": {
+    "name": "Observational cosmology",
+    "scope": "Large-scale structure and galaxy populations",
+    "tagged_documents": 1
+  },
+  "C4.07": {
+    "name": "Environmental astrophysics",
+    "scope": "Effects of environments on galaxies",
+    "tagged_documents": 0
+  },
+  "C4.08": {
+    "name": "High-redshift astronomy",
+    "scope": "Early galaxy populations and formation",
+    "tagged_documents": 2
+  },
+  "C4.09": {
+    "name": "Astroinformatics",
+    "scope": "Data mining, statistical learning and astronomical databases",
+    "tagged_documents": 1
+  },
+  "C4.10": {
+    "name": "Machine learning in astronomy",
+    "scope": "Classification, segmentation and anomaly detection",
+    "tagged_documents": 1
+  },
+  "C4.11": {
+    "name": "Multiwavelength astronomy",
+    "scope": "Combined analysis of optical, infrared, radio and other observations",
+    "tagged_documents": 2
+  },
+  "C4.12": {
+    "name": "Visual classification",
+    "scope": "Expert classification and citizen science",
+    "tagged_documents": 1
+  },
+  "C4.13": {
+    "name": "Parametric morphology",
+    "scope": "Sérsic fitting and bulge–disk decomposition",
+    "tagged_documents": 2
+  },
+  "C4.14": {
+    "name": "Non-parametric morphology",
+    "scope": "CAS, Gini coefficient, M20 and MID statistics",
+    "tagged_documents": 3
+  },
+  "C4.15": {
+    "name": "Kinematic classification",
+    "scope": "Rotation support, velocity dispersion, λR and V/σ",
+    "tagged_documents": 1
+  },
+  "C4.16": {
+    "name": "Astronomical image processing",
+    "scope": "PSF correction, deblending, segmentation and background subtraction",
+    "tagged_documents": 0
+  },
+  "C4.17": {
+    "name": "Machine learning classification",
+    "scope": "CNNs, vision transformers and ensemble classifiers",
+    "tagged_documents": 1
+  },
+  "C4.18": {
+    "name": "Unsupervised morphology",
+    "scope": "Clustering, dimensionality reduction and representation learning",
+    "tagged_documents": 1
+  },
+  "C4.19": {
+    "name": "Statistical analysis",
+    "scope": "Selection functions, uncertainty quantification and hypothesis testing",
+    "tagged_documents": 1
+  },
+  "C4.20": {
+    "name": "Simulation-based inference",
+    "scope": "Synthetic observations and observational comparisons",
+    "tagged_documents": 1
+  },
+  "C4.21": {
+    "name": "Observational biases",
+    "scope": "Surface brightness dimming, morphological K-correction, inclination and resolution",
+    "tagged_documents": 5
+  },
+  "C5.01": {
+    "name": "First galaxies",
+    "scope": "How and when did the earliest galaxies form?",
+    "tagged_documents": 1
+  },
+  "C5.02": {
+    "name": "High-redshift galaxy morphology",
+    "scope": "How different were early galaxies from contemporary populations?",
+    "tagged_documents": 3
+  },
+  "C5.03": {
+    "name": "Early disk formation",
+    "scope": "How quickly did rotationally supported galaxies emerge?",
+    "tagged_documents": 1
+  },
+  "C5.04": {
+    "name": "Origin of the Hubble sequence",
+    "scope": "When and through which mechanisms did modern galaxy morphologies develop?",
+    "tagged_documents": 3
+  },
+  "C5.05": {
+    "name": "Early massive galaxies",
+    "scope": "Can current galaxy formation models reproduce their observed abundance?",
+    "tagged_documents": 1
+  },
+  "C5.06": {
+    "name": "Early quiescent galaxies",
+    "scope": "How did galaxies cease forming stars so early?",
+    "tagged_documents": 1
+  },
+  "C5.07": {
+    "name": "Little Red Dots",
+    "scope": "What are the physical origins of these compact astronomical sources?",
+    "tagged_documents": 1
+  },
+  "C5.08": {
+    "name": "AGN feedback and quenching",
+    "scope": "How does black hole activity regulate galaxy evolution?",
+    "tagged_documents": 2
+  },
+  "C5.09": {
+    "name": "Dark matter substructure",
+    "scope": "How does dark matter influence internal galaxy structure?",
+    "tagged_documents": 0
+  },
+  "C5.10": {
+    "name": "Ultra-diffuse galaxies",
+    "scope": "Which formation mechanisms produce these extended, faint systems?",
+    "tagged_documents": 0
+  },
+  "C5.11": {
+    "name": "Galactic angular momentum",
+    "scope": "How does angular momentum evolve during galaxy assembly?",
+    "tagged_documents": 0
+  },
+  "C5.12": {
+    "name": "Cosmic web and galaxy alignment",
+    "scope": "How does large-scale structure influence galaxy morphology?",
+    "tagged_documents": 0
+  },
+  "C5.13": {
+    "name": "Galaxy merger history",
+    "scope": "What is the relative contribution of mergers to morphological evolution?",
+    "tagged_documents": 0
+  },
+  "C5.14": {
+    "name": "Circumgalactic medium",
+    "scope": "How do gas flows regulate galaxy growth and star formation?",
+    "tagged_documents": 1
+  },
+  "C5.15": {
+    "name": "Bulge formation",
+    "scope": "What are the relative roles of mergers, instabilities and secular evolution?",
+    "tagged_documents": 1
+  },
+  "C5.16": {
+    "name": "Evolution of bars and spiral arms",
+    "scope": "When do these structures emerge, and how do they transform galaxies?",
+    "tagged_documents": 1
+  },
+  "C5.17": {
+    "name": "Simulation–observation discrepancies",
+    "scope": "Which physical processes are inadequately modeled?",
+    "tagged_documents": 3
+  },
+  "C5.18": {
+    "name": "Astronomical foundation models",
+    "scope": "Can general-purpose astronomical representations improve scientific discovery?",
+    "tagged_documents": 1
+  },
+  "C5.19": {
+    "name": "AI-assisted anomaly discovery",
+    "scope": "Can ML identify previously unknown galaxy populations?",
+    "tagged_documents": 1
+  },
+  "C5.20": {
+    "name": "Simulation-based scientific inference",
+    "scope": "Can observations constrain complex galaxy formation models?",
+    "tagged_documents": 0
+  }
+}
