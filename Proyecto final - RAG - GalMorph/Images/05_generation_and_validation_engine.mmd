@@ -1,0 +1,14 @@
+flowchart TD
+    A[Question] --> C[Context Builder]
+    B[Retrieved evidence] --> C
+    C -->|Context| D[Gemini Generator]
+    D -->|Draft| E[Response Validator]
+    C -->|Supporting evidence| E
+
+    E --> F{Accepted?}
+    F -->|Yes| G[Citation Processing]
+    F -->|No| H[Abstention]
+
+    G --> I[Answer + Citations]
+    I --> J[QueryResponse]
+    H --> J

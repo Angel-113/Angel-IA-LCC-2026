@@ -1,0 +1,8 @@
+flowchart TD
+    A[DocumentSource] --> B[Parser]
+    B -->|Sections| C[Chunker]
+    C -->|Chunks| D[Google Embedder]
+    D -->|Vectors| E[Vector Store]
+    C -->|Text and metadata| E
+    E --> F[(ChromaDB)]
+    E --> G[UploadResponse]

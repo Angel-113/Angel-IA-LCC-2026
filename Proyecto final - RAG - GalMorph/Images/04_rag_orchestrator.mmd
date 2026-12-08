@@ -1,0 +1,18 @@
+flowchart TD
+    A[QueryRequest] --> B[RAG Orchestrator]
+    H[(Conversation History)] --> C[Conversation Manager]
+    B --> C
+    C -->|Standalone query| D[Retrieval Engine]
+    D -->|RetrievalResult| E[Domain Detector]
+    D -->|Evidence| F[Decision Engine]
+    E -->|DomainAssessment| F
+
+    F -->|Generate| G[Generation Pipeline]
+    F -->|Abstain| I[Abstention]
+
+    G -->|Accepted answer| J[QueryResponse]
+    G -->|Rejected answer| I
+    I --> J
+
+    J --> H
+    J --> K[FastAPI]

@@ -7,8 +7,7 @@ Un sistema RAG que responde preguntas de investigación sobre morfología de gal
 | Castillo Aranda Ángel Ricardo |
 | Lara Andrade Luis |
 
-
-[Watch the video](<Videos/PruebaDeUso.mp4>)
+[Video](<Videos/PruebaDeUso.mp4>)
 
 ## Organización del proyecto
 
@@ -86,6 +85,54 @@ Proyecto final - RAG - GalMorph/
 ```
 
 Durante la configuración y ejecución también se crean `venv/` (entorno virtual), `.env` (configuración local) y `storage/chroma/` (índice vectorial persistente). Estos archivos y directorios no deben subirse al repositorio. Se omiten los directorios generados por Python, como `__pycache__/`.
+
+## Arquitectura del sistema
+
+GalMorph-RAG está constituido por cinco módulos principales.
+Los siguientes diagramas representan el flujo de información,
+las interfaces entre componentes y las transformaciones de
+datos realizadas durante la ejecución del sistema.
+
+### 1. Interfaz de usuario y API
+
+Representa la comunicación entre Streamlit y FastAPI,
+así como las interfaces que conectan la capa de presentación
+con los motores de ingesta y procesamiento de consultas.
+
+![Interfaz de usuario y API](Images/01_frontend_and_api.svg)
+
+### 2. Motor de ingesta
+
+Se encarga de la extracción, segmentación y transformación
+vectorial de los documentos, así como del almacenamiento
+de sus contenidos y metadatos en ChromaDB.
+
+![Motor de ingesta](Images/02_ingestion_engine.svg)
+
+### 3. Motor de recuperación
+
+Transforma las consultas del usuario en representaciones
+vectoriales y recupera los fragmentos documentales más
+relevantes mediante búsquedas por similitud semántica.
+
+![Motor de recuperación](Images/03_retrieval_engine.svg)
+
+### 4. Orquestador RAG
+
+Coordina los módulos responsables del procesamiento de
+consultas, la evaluación del dominio, la recuperación de
+evidencia y la toma de decisiones para generar una respuesta
+o abstenerse cuando la información disponible es insuficiente.
+
+![Orquestador RAG](Images/04_rag_orchestrator.svg)
+
+### 5. Motor de generación y validación
+
+Construye el contexto a partir de la evidencia recuperada,
+genera una respuesta mediante Gemini y valida las referencias
+documentales antes de entregar el resultado al usuario.
+
+![Motor de generación y validación](Images/05_generation_and_validation_engine.svg)
 
 ## Módulos del proyecto
 

@@ -1,0 +1,5 @@
+flowchart LR
+    U[User] <--> S[Streamlit]
+    S <-->|HTTP / JSON| F[FastAPI]
+    F <-->|QueryRequest / QueryResponse| O[RAG Orchestrator]
+    F <-->|DocumentSource / UploadResponse| I[Ingestion Engine]
