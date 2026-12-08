@@ -1,7 +1,0 @@
-flowchart TD
-    A[Query + Top-k] --> B[Retrieval Engine]
-    B -->|Text| C[Google Embedder]
-    C -->|Query vector| B
-    B -->|Vector + Top-k| D[(ChromaDB)]
-    D -->|Chunks + Distances + Metadata| B
-    B --> E[RetrievalResult]
