@@ -7,6 +7,9 @@ Un sistema RAG que responde preguntas de investigación sobre morfología de gal
 | Castillo Aranda Ángel Ricardo |
 | Lara Andrade Luis |
 
+
+[Watch the video](<Videos/PruebaDeUso.mp4>)
+
 ## Organización del proyecto
 
 ```text
